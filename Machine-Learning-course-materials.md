@@ -1,2 +1,2 @@
 * Helio-ML online book: [https://github.com/HelioML/](https://github.com/HelioML/)
-* [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) by (Jake VanderPlas) chapter on machine learning: [https://jakevdp.github.io/PythonDataScienceHandbook/05.00-machine-learning.html](https://jakevdp.github.io/PythonDataScienceHandbook/05.00-machine-learning.html)
+* [Python Data Science Handbook](https://jakevdp.github.io/PythonDataScienceHandbook/) by (Jake VanderPlas) chapter on machine learning: [https://jakevdp.github.io/PythonDataScienceHandbook/05.00-machine-learning.html](https://jakevdp.github.io/PythonDataScienceHandbook/05.00-machine-learning.html)  (using [scikit-learn](https://scikit-learn.org))
